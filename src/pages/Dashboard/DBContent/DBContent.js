@@ -1,4 +1,5 @@
 import { Box, Typography } from "@mui/material";
+import PaymentNotice from "../../../components/PaymentNotice/PaymentNotice";
 
 function DBContent() {
   return (
@@ -11,6 +12,8 @@ function DBContent() {
         maxWidth: "100%",
       }}
     >
+      <PaymentNotice />
+
       <Box
         sx={{
           width: "100%",
