@@ -1,3 +1,4 @@
+import paymentNoticeHtml from "../components/PaymentNotice/paymentNoticeHtml";
 
 
 const data = [
@@ -104,6 +105,7 @@ const data = [
           name: "Payment",
           content: `
             <div class="payment">
+              ${paymentNoticeHtml}
               <p>
                 For participating in the WorkLearn class, you can earn up to $1000.
                 WorkLearn follows the Siena Francis House bi-weekly payment schedule.
